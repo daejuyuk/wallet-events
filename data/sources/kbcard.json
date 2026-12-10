@@ -7,9 +7,9 @@
  "type": "kbcard",
  "url": "https://card.kbcard.com/BON/DVIEW/HBBMCXCRVNEC0001",
  "file": "https://raw.githubusercontent.com/daejuyuk/wallet-events/main/data/sources/kbcard.json",
- "fetched_at": "2026-12-09T10:06:05+09:00",
+ "fetched_at": "2026-12-10T14:23:50+09:00",
  "ok": true,
- "count": 108,
+ "count": 107,
  "items": [
   {
    "id": "1002867",
@@ -554,14 +554,6 @@
    "end": "2027-07-16",
    "url": "https://card.kbcard.com/BON/DVIEW/HBBMCXCRVNEC0001",
    "detail": "래디슨호텔그룹 영국호텔 12% 즉시할인 기간 예약 및 숙박 2026.8.5(수) ~ 2027.7.16(금) 대상 KB국민 신용/체크 국내외겸용 카드 고객 내용 행사 기간 안에 대상카드로 '바로가기'를 통해 영국 내 래디슨 그룹 호텔 예약할 때 프로모션 코드 KBKM26 입력하면 BAR(Best Available Rate)에서 12% 즉시할인 바로가기 영국 특집 보기 래디슨 호텔 그룹 전 세계 120여 개국에서 운영 중이거나 개발 중인 1,600개 이상의 호텔을 보유한 래디슨 호텔 그룹은 유럽, 중동, 아프리카(EMEA)와 아시아 태평양(APAC) 지역을 중심으로 글로벌 입지를 지속적으로 확대하고 있습니다. 럭셔리 라이프스타일 브랜드 래디슨 컬렉션(Radisson Collection)부터 합리적인 라이프스타일 브랜드 프라이즈호텔(prizeotel)까지, 다양한 여행 스타일과 예산에 맞춘 폭넓은 브랜드 포트폴리오를 제공합니다. 래디슨 호텔 그룹은 단순한 숙박을 넘어, 고객에게 오래도록 기억에 남는 경험을 선사하는 호텔 본연의 가치를 바탕으로 여행객과 파트너 모두에게 신뢰받는 글로벌 호텔 그룹이 되기 위해 노력하고 있습니다. 프로모션 참가 호텔 Radisson Hotel London Heathrow Airport Radisson Red London Heathrow Airport Radisson Red Liverpool Radisson Blu Manchester Airport Radisson Manchester City Centre Radisson Hotel York Radisson Blu Leeds Radisson Red Glasgow Radisson Blu Stansted Radisson Blu Jersey Waterfront Radisson Blu Birmingham Radisson Blu Sheffield 혜택 제공 대상카드 번호, 프로모션 코드 입력하면 바로 제공"
-  },
-  {
-   "id": "1001619",
-   "list_text": "마스터카드1688.com 5% 즉시할인 2026.09.09~2026.12.09 할인 여행 해외",
-   "start": "2026-09-09",
-   "end": "2026-12-09",
-   "url": "https://card.kbcard.com/BON/DVIEW/HBBMCXCRVNEC0001",
-   "detail": "마스터카드1688.com 5% 즉시할인 기간 2026.9.9(수) ~ 쿠폰 소진 시 대상 KB국민 마스터 개인 신용/체크카드 기보유 고객 (KB국민 기업, 비씨, 마에스트로 제외, Apply Apy/Google Pay/Kakao Pay/Toss Pay 등은 국내 매출로 적용되어 제외) 내용 행사 기간 안에 1688.com에서 대상카드로 결제하면 5%(건당 최대 20,000원 상당) 즉시할인 혜택 제공(1688 계정 및 대상카드 번호당 주 1회) 바로가기 혜택 제공 대상카드 번호 입력하면 바로 제공"
   },
   {
    "id": "1001569",
