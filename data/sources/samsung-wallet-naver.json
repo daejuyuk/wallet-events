@@ -9,7 +9,7 @@
  "type": "static",
  "url": "https://bridge.swalletevent.com/",
  "file": "https://raw.githubusercontent.com/daejuyuk/wallet-events/main/data/sources/samsung-wallet-naver.json",
- "fetched_at": "2026-12-21T03:59:40+09:00",
+ "fetched_at": "2026-12-22T07:20:05+09:00",
  "ok": true,
  "count": 1,
  "items": [
