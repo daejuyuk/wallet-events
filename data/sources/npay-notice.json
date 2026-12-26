@@ -6,7 +6,7 @@
  "type": "render",
  "url": "https://pay.naver.com/member/notice?categoryCode=EVENT",
  "file": "https://raw.githubusercontent.com/daejuyuk/wallet-events/main/data/sources/npay-notice.json",
- "fetched_at": "2026-12-26T05:20:52+09:00",
+ "fetched_at": "2026-12-27T04:14:01+09:00",
  "ok": true,
  "count": 21,
  "items": [
